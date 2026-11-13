@@ -1,0 +1,49 @@
+{
+  "gnome": [],
+  "challenge": [],
+  "offer": [],
+  "legal-privacy": [],
+  "payment": [],
+  "legal-offer": [],
+  "transcription": [],
+  "movieclub": [],
+  "travel": [
+    {
+      "type": "video",
+      "url": "https://player.vimeo.com/video/508275156"
+    }
+  ],
+  "privacy": [],
+  "audioclub": [
+    {
+      "type": "video",
+      "url": "https://player.vimeo.com/video/685962914?h=9591a62961"
+    }
+  ],
+  "reading": [],
+  "tenses": [],
+  "englishclub": [],
+  "english": [
+    {
+      "type": "video",
+      "url": "https://player.vimeo.com/video/390551408?h=9bd78b7352"
+    },
+    {
+      "type": "video",
+      "url": "https://player.vimeo.com/video/497718829?h=3ec768773c"
+    },
+    {
+      "type": "video",
+      "url": "https://player.vimeo.com/video/820617859?h=833b3ea091"
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube-nocookie.com/embed/Ggn2R1ZBShs"
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube-nocookie.com/embed/yS8GWlrxxZ0"
+    }
+  ],
+  "home": []
+}
